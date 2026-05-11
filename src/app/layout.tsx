@@ -1,16 +1,6 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import Link from "next/link";
+import "@/app/globals.css";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -22,12 +12,49 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const navs = [
+    {name: 'Custom Loading', url: '/customLoading'},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+    // {name: '', url: ''},
+  ];
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="en">
+      <body className={`flex flex-col gap-10 h-screen p-3`}>
+        <header className={`p-2 rounded-full bg-amber-900`}>
+          <nav>
+            <ul className={`flex gap-5`}>
+              {navs.map((nav, index) => {
+                return(
+                  <li key={index} className={`p-1 rounded-full border-2 text-green-600 font-bold hover:text-fuchsia-600`}>
+                    <Link href={nav.url}>{nav.name}</Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </nav>
+        </header>
+        {children}
+      </body>
     </html>
   );
 }

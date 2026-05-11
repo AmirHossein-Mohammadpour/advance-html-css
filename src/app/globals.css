@@ -12,9 +12,38 @@
   --font-mono: var(--font-geist-mono);
 }
 
+@theme {
+  --animate-customLoading: something 1.4s infinite;
+  @keyframes something {
+    0% {
+      box-shadow: 0 0 0 #000;
+      opacity: 0;
+      transform: translate(-50px) scale(1);
+    }
+    50% {
+      box-shadow: 0 0px 25px #000;
+      opacity: 1;
+      transform: translate(0) scale(1.2);
+    }
+    100% {
+      box-shadow: 0 0 0 #000;
+      opacity: 0;
+      transform: translate(50px) scale(1);
+    }
+  }
+}
+
+@utility animation-delay-none {
+    animation-delay: 0s;
+}
+@utility animation-delay-* {
+    animation-delay: --value([*]);
+    animation-delay: calc(--value(integer) * 1ms);
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: #262626;
     --foreground: #ededed;
   }
 }
