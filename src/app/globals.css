@@ -53,3 +53,12 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* #c {
+  width: 1000px;
+  height: 500px;
+  border: 1px solid red;
+  background-image: url('public/images/2.jpg');
+  background-position: center;
+  filter: blur(0) brightness(1);
+} */

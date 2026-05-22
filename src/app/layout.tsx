@@ -14,7 +14,7 @@ export default function RootLayout({
 }>) {
   const navs = [
     {name: 'Custom Loading', url: '/customLoading'},
-    // {name: '', url: ''},
+    {name: 'Hover in Hawaie', url: '/hoverInHawaie'},
     // {name: '', url: ''},
     // {name: '', url: ''},
     // {name: '', url: ''},
@@ -39,13 +39,13 @@ export default function RootLayout({
   ];
   return (
     <html lang="en">
-      <body className={`flex flex-col gap-10 h-screen p-3`}>
-        <header className={`p-2 rounded-full bg-amber-900`}>
+      <body className={`flex flex-col gap-5 h-screen p-3`}>
+        <header className={`p-2 rounded-full bg-black/75 text-xs`}>
           <nav>
-            <ul className={`flex gap-5`}>
+            <ul className={`flex gap-2`}>
               {navs.map((nav, index) => {
                 return(
-                  <li key={index} className={`p-1 rounded-full border-2 text-green-600 font-bold hover:text-fuchsia-600`}>
+                  <li key={index} className={`p-1.5 rounded-full border text-violet-700 font-bold hover:text-blue-700`}>
                     <Link href={nav.url}>{nav.name}</Link>
                   </li>
                 );
