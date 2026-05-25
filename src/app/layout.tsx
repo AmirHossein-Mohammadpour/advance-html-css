@@ -53,7 +53,7 @@ export default function RootLayout({
             </ul>
           </nav>
         </header>
-        {children}
+        <main className={`h-full border border-black mb-10`}>{children}</main>
       </body>
     </html>
   );

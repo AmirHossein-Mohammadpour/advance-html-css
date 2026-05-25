@@ -1,6 +1,6 @@
 const Page = () => {
   return (
-    <main className={`h-full`}>
+    <div className={`h-full`}>
       <section className={`w-full h-full relative`}>
         <div 
           id="layer1" 
@@ -10,7 +10,7 @@ const Page = () => {
         ></div>
         <div id="layer2" className={`w-full h-full bg-[url("public/images/2.jpg")] bg-center peer-hover:blur-md transition-all duration-2000`}></div>
       </section>
-    </main>
+    </div>
   )
 }
 
