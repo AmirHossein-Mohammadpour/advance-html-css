@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "@/app/globals.css";
+import { rubik } from "@/_ui/font";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -15,7 +16,7 @@ export default function RootLayout({
   const navs = [
     {name: 'Custom Loading', url: '/customLoading'},
     {name: 'Hover in Hawaie', url: '/hoverInHawaie'},
-    // {name: '', url: ''},
+    {name: 'Custom List', url: '/customList'},
     // {name: '', url: ''},
     // {name: '', url: ''},
     // {name: '', url: ''},
@@ -38,8 +39,8 @@ export default function RootLayout({
     // {name: '', url: ''},
   ];
   return (
-    <html lang="en">
-      <body className={`flex flex-col gap-5 h-screen p-3`}>
+    <html lang="en" className={`${rubik.variable}`}>
+      <body className={`flex flex-col gap-5 h-screen p-3 font-rubik bg-neutral-800 text-neutral-300`}>
         <header className={`p-2 rounded-full bg-black/75 text-xs`}>
           <nav>
             <ul className={`flex gap-2`}>
@@ -53,7 +54,7 @@ export default function RootLayout({
             </ul>
           </nav>
         </header>
-        <main className={`h-full border border-black mb-10`}>{children}</main>
+        <main className={`h-full border border-black mb-10 p-2`}>{children}</main>
       </body>
     </html>
   );

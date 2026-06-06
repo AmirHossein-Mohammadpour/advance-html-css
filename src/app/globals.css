@@ -6,10 +6,7 @@
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-rubik: var(--rubik);
 }
 
 @theme {
@@ -31,6 +28,25 @@
       transform: translate(50px) scale(1);
     }
   }
+  --shadow-myCustom: inset 1px 2px 2px #888,
+                     inset 10px 20px 20px #666a,
+                     inset 20px 40px 40px #4445,
+                     inset -2px -4px 2px #000,
+                     inset -10px -20px 20px #000a,
+                     inset -20px -40px 40px #0005,
+                     2px 5px 3px #000a,
+                     4px 10px 10px #0007,
+                     10px 20px 50px #0002;
+                     
+  --shadow-myCustom2: inset 1px 2px 2px #888,
+                      inset 2px 4px 5px #666a,
+                      inset 4px 8px 10px #4445,
+                      inset -2px -4px 2px #000,
+                      inset -2px -4px 5px #000a,
+                      inset -4px -8px 10px #0005,
+                      2px 5px 3px #000a,
+                      4px 10px 10px #0007,
+                      10px 20px 50px #0002;
 }
 
 @utility animation-delay-none {
@@ -41,18 +57,6 @@
     animation-delay: calc(--value(integer) * 1ms);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #262626;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
 
 /* #c {
   width: 1000px;
